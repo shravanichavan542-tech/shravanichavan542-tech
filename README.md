@@ -35,7 +35,6 @@ Computer Engineering Graduate passionate about **Full Stack Development, Java, A
 
 ## 📫 Connect With Me
 
-* **GitHub:** [shravanichavan542-tech](https://github.com/shravanichavan542-tech)
 * **LinkedIn:** https://www.linkedin.com/in/shravani-chavan-aa8b232b9/
 * **Email:** shravanichavan542@gmail.com
 
