@@ -6,17 +6,13 @@ Computer Engineering Graduate passionate about **Full Stack Development, Java, A
 
 * Java
 * Python
-* JavaScript
 * React
 * Node.js
-* Express.js
-* HTML
-* CSS
 * Tailwind CSS
 * MongoDB
 * MySQL
 * JDBC
-* Git & GitHub
+
 
 ## 🔥 Featured Projects
 
