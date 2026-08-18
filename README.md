@@ -4,40 +4,39 @@ Computer Engineering Graduate passionate about **Full Stack Development, Java, A
 
 ## 🚀 Tech Stack
 
-* Java
-* Python
-* React
-* Node.js
-* Tailwind CSS
-* MongoDB
-* MySQL
-* JDBC
+**Languages:** Java • Python • JavaScript • SQL
 
+**Frontend:** React • HTML • CSS • Tailwind CSS
+
+**Backend:** Node.js • Express.js • REST APIs
+
+**Database:** MySQL • MongoDB • JDBC
+
+**Tools:** Git • GitHub • VS Code
 
 ## 🔥 Featured Projects
 
-* **DevArchitect AI** — AI-powered developer assistant for generating technical solutions and helping developers plan applications.
+* **DevArchitect AI** — AI-powered developer assistant for analyzing requirements, generating technical solutions, and helping developers plan applications.
 
-* **DriveHub** — Cloud-based file storage and management application built with Java, JDBC, and MySQL.
+* **DriveHub** — Cloud-based file storage and management application built using Java, JDBC, MySQL, and file handling.
 
-* **INVSTO** — AI-powered trading system that analyzes market trends and provides intelligent trading insights.
+* **INVSTO** — AI-powered trading system designed to analyze market trends and provide intelligent trading insights.
 
-* **Bank Management System** — Banking application for managing accounts, transactions, and customer information.
+* **Bank Management System** — Banking application for managing accounts, customers, and transactions.
 
-## 💡 What I'm Interested In
+## 💡 Areas of Interest
 
 * Full Stack Development
 * AI & Machine Learning
 * Backend Development
 * Software Engineering
-* Building practical and scalable applications
-
+* Problem Solving
 
 ## 📫 Connect With Me
 
-* **LinkedIn:** https://www.linkedin.com/in/shravani-chavan-aa8b232b9/
-* **Email:** shravanichavan542@gmail.com
+* **LinkedIn:** [Add your LinkedIn profile](#)
+* **Email:** Add your professional email
 
 ---
 
-⭐ *Always learning, building, and improving.*
+⭐ **Always learning, building, and improving.**
