@@ -1,4 +1,4 @@
-<img width="851" height="858" alt="image" src="https://github.com/user-attachments/assets/9721b0a8-8a56-4685-bc96-b92e20cd9ebb" /># Hi, I'm Shravani 👋
+# Hi, I'm Shravani 👋
 
 Computer Engineering Graduate passionate about **Full Stack Development, Java, AI/ML, and building real-world applications.**
 
