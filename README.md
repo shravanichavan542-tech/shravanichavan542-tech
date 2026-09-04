@@ -18,8 +18,6 @@ Computer Engineering Graduate passionate about **Full Stack Development, Java, A
 
 * **DevArchitect AI** — AI-powered developer assistant for analyzing requirements, generating technical solutions, and helping developers plan applications.
 
-* **DriveHub** — Cloud-based file storage and management application built using Java, JDBC, MySQL, and file handling.
-
 * **INVSTO** — AI-powered trading system designed to analyze market trends and provide intelligent trading insights.
 
 * **Bank Management System** — Banking application for managing accounts, customers, and transactions.
